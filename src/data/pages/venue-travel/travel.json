@@ -1,104 +1,78 @@
 {
   "slug": "venue-travel/travel",
-  "title": "Travel Information",
-  "summary": "Travel and visa information for Gold Coast, Queensland, Australia.",
+  "title": "Travel to Gold Coast",
+  "summary": "Practical transport options from Gold Coast Airport and Brisbane Airport to Crowne Plaza Surfers Paradise.",
   "kind": "basic",
   "sections": [
     {
-      "heading": "Accessibility from Major International Hubs",
-      "bullets": [
-        "Brisbane Airport (BNE) is approximately 85 km from the Gold Coast, just over an hour by car or shuttle. It is a major international hub with direct connections to Asia, including Tokyo, Singapore, Hong Kong, and Seoul; North America, including Los Angeles and Vancouver; and Europe via one-stop flights through hubs such as Doha, Dubai, and Singapore.",
-        "Gold Coast Airport (OOL) is approximately 30 minutes from the venue. It provides regional and selected international connections, particularly to New Zealand and Southeast Asia."
-      ],
-      "paragraphs": []
-    },
-    {
-      "heading": "Transportation Infrastructure",
-      "bullets": [
-        "The region is served by the G:link light rail, buses, shuttles, taxis, and rideshare services.",
-        "The Gold Coast Convention and Exhibition Centre is centrally located in Broadbeach and is easily accessible from nearby hotels, transit stops, and major roadways.",
-        "The Gold Coast Convention and Exhibition Centre is located next to Broadbeach North tram station.",
-        "Frequent airport shuttle services and car hire options make intercity travel straightforward.",
-        "Recommended hotels are within walking distance of the venue."
-      ],
-      "paragraphs": []
-    },
-    {
-      "heading": "Travel Restrictions and Entry",
+      "heading": "Conference Venue",
       "paragraphs": [
-        "Australia maintains a transparent and streamlined visa system for international visitors. Most participants can apply for an Electronic Travel Authority or eVisitor visa online. Current entry conditions are traveller-friendly, with no major restrictions for most countries in Asia, Europe, and the Americas."
+        "All routes below finish at <strong>Crowne Plaza Surfers Paradise, 2807 Gold Coast Highway, Surfers Paradise, QLD 4217</strong>. The closest G:link light rail stop is <strong>Florida Gardens</strong>, next to the hotel."
       ]
     },
     {
-      "heading": "Visa Policy",
+      "heading": "Flying Directly to Gold Coast Airport (OOL)",
       "paragraphs": [
-        "Australia offers a structured and accessible visa system for academic conference attendees from around the world. IEEE SSCI 2027 will provide visa guidance, official documentation, and personalized assistance to support a smooth entry process.",
-        "A full list of visa options by nationality is available from the Australian Government visa finder."
+        "Gold Coast Airport is approximately 20 km south of the venue. A direct flight to OOL is the simplest option when suitable flights are available."
       ],
-      "bullets": [
-        {
-          "label": "Australian Government visa finder",
-          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/visit"
-        }
-      ]
-    },
-    {
-      "heading": "Visa Requirements by Region",
       "table": {
-        "headers": [
-          "Visa Type",
-          "Eligible Participants",
-          "Cost",
-          "Application Method",
-          "Processing Time"
-        ],
+        "headers": ["Option", "Route", "Indicative Cost", "Typical Time"],
         "rows": [
           [
-            "eVisitor Visa (Subclass 651)",
-            "Citizens of the EU, UK, and several other European countries",
-            "Free of charge",
-            "Apply online",
-            "1-10 business days"
+            "Uber or other rideshare",
+            "Use the designated rideshare pick-up area outside the terminal and travel directly to Crowne Plaza Surfers Paradise.",
+            "Approximately AUD 60 per vehicle; the live app price may be higher during busy periods.",
+            "About 40 minutes, depending on traffic"
           ],
           [
-            "Electronic Travel Authority (ETA, Subclass 601)",
-            "Passport holders from the USA, Canada, Japan, South Korea, Singapore, and others",
-            "Small service fee, approximately AUD $20",
-            "Apply via the Australian ETA app or authorized agents",
-            "Immediate to 3 business days"
+            "Route 777 bus + G:link light rail",
+            "Take route 777 from Gold Coast Airport and get off at <strong>Burleigh Heads station</strong>. Transfer to the northbound G:link tram towards Helensvale and get off at Florida Gardens.",
+            "AUD 0.50 for the complete journey when transfer rules are met and the same payment method is used.",
+            "Allow approximately 50–60 minutes"
           ],
           [
-            "Visitor Visa (Subclass 600)",
-            "All other countries, including India, China, Bangladesh, Pakistan, Nigeria, and others",
-            "Approximately AUD $150",
-            "Apply online via ImmiAccount",
-            "2-4 weeks, longer for high-risk regions; apply at least 6-8 weeks in advance"
+            "G:link light rail",
+            "There is no direct tram from the airport terminal. Connect to G:link using route 777, then travel north to Florida Gardens.",
+            "Included in the AUD 0.50 Translink journey when the transfer is completed within the permitted time.",
+            "The tram portion is approximately 20–25 minutes"
           ]
         ]
-      },
-      "paragraphs": []
+      }
     },
     {
-      "heading": "Visa Support Letter Template",
+      "heading": "Flying to Brisbane Airport (BNE)",
       "paragraphs": [
-        "IEEE SSCI 2027 will provide personalized visa support letters upon request for registered authors, presenters, and attendees. A sample visa support letter will be made available for download and customization through the conference website."
+        "Brisbane Airport offers a wider range of domestic and international flights and is approximately 85–90 km from the venue."
       ],
-      "bullets": [
-        "Full conference details, including title, location, and dates",
-        "Confirmation of registration or accepted paper",
-        "Contact details of the organizing committee",
-        "Host institution affiliation, if applicable"
-      ]
+      "table": {
+        "headers": ["Option", "Route", "Indicative Cost", "Typical Time"],
+        "rows": [
+          [
+            "Taxi or rideshare",
+            "Travel directly from the Domestic or International Terminal to Crowne Plaza Surfers Paradise. Follow airport signs to the taxi rank or designated rideshare pick-up area.",
+            "Approximately AUD 150–240 per vehicle, depending on traffic, demand, tolls, and airport fees.",
+            "About 75–95 minutes; allow longer during peak traffic"
+          ],
+          [
+            "Airtrain + G:link light rail",
+            "Take Airtrain from Brisbane Domestic or International Airport to Helensvale. Transfer to the southbound G:link tram towards Burleigh Heads and get off at Florida Gardens. Walk to the hotel.",
+            "From approximately AUD 24.30 per adult one way for the Airtrain and tram connection. Check current fares before travel.",
+            "Allow approximately 2 hours 20 minutes–2 hours 40 minutes."
+          ]
+        ]
+      }
     },
     {
-      "heading": "Ease of Travel and Local Attractions",
-      "bullets": [
-        "Pristine beaches, including Surfers Paradise",
-        "Rainforests and national parks, including Springbrook and Lamington",
-        "Theme parks, cultural festivals, and wildlife encounters",
-        "A safe, walkable, and welcoming environment for international guests"
+      "heading": "Tickets and Live Journey Information",
+      "paragraphs": [
+        "Queensland Translink bus, train, and tram fares are currently AUD 0.50 per journey, excluding Airtrain. For transfers, each passenger should tap on and tap off every service with the same contactless card, device, or go card. Fares, routes, and timetables may change before February 2027, so please check live information shortly before travelling."
       ],
-      "paragraphs": []
+      "bullets": [
+        {"label": "Plan a journey with Translink", "href": "https://translink.com.au/plan-your-journey/journey-planner"},
+        {"label": "Check Brisbane Airtrain fares and tickets", "href": "https://www.airtrain.com.au/tickets/fare-calculator/"},
+        {"label": "Gold Coast Airport transport information", "href": "https://www.goldcoastairport.com.au/to-and-from-the-airport/transport-options"},
+        {"label": "Brisbane Airport transport information", "href": "https://www.bne.com.au/passenger/to-and-from/transport-options"}
+      ]
     }
   ]
 }

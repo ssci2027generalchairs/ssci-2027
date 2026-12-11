@@ -1,70 +1,46 @@
 {
   "slug": "venue-travel/accommodation",
   "title": "Accommodation",
-  "summary": "Recommended accommodation options near the Gold Coast Convention and Exhibition Centre.",
+  "summary": "Book the SSCI 2027 conference hotel at a special rate, or explore other nearby upscale accommodation.",
   "kind": "basic",
   "sections": [
     {
-      "heading": "Accommodation",
+      "heading": "Crowne Plaza Surfers Paradise — Conference Hotel",
+      "paragraphs": [
+        "Stay at the conference venue at the special SSCI 2027 rate of <strong>AUD 205 per night, including breakfast for one guest</strong>. At the time of comparison, the hotel's public rate was AUD 305 per night, making the conference rate excellent value.",
+        "The conference rate applies to stays from <strong>12 to 20 February 2027</strong>, with the last check-out on 20 February. Rooms at this rate are limited, so please book as early as possible. Availability is expected to be very limited after <strong>29 December 2026</strong>.",
+        "The organizing team will continue working with the hotel to extend the booking period where possible, but an extension cannot be guaranteed.",
+        "<strong>Address:</strong> 2807 Gold Coast Highway, Surfers Paradise, QLD 4217, Australia.",
+        "For dates outside the conference-rate period or assistance with a booking, contact the conference team at <a href=\"mailto:ssci2027@intelliaevents.com.au\">ssci2027@intelliaevents.com.au</a>."
+      ],
+      "bullets": [
+        {
+          "label": "Crowne Plaza Surfers Paradise official website",
+          "href": "https://crowneplazasurfersparadise.com.au/"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Book the SSCI 2027 conference rate",
+          "href": "https://book.passkey.com/e/51366738",
+          "note": "Book early — rooms are limited and availability after 29 December 2026 is expected to be very limited."
+        }
+      ]
+    },
+    {
+      "heading": "Other Nearby 4–5 Star Hotels",
+      "paragraphs": [
+        "The hotels below are additional upscale options in Surfers Paradise and nearby Broadbeach. They are not part of the SSCI 2027 room block, and their rates and availability should be checked directly with each property."
+      ],
       "table": {
-        "headers": [
-          "Hotel",
-          "Website",
-          "Indicative Rate",
-          "Distance to GCCEC",
-          "Notes"
-        ],
+        "headers": ["Hotel", "Area", "Website"],
         "rows": [
-          [
-            "Dorsett Gold Coast",
-            "https://www.dorsetthotels.com/dorsett-gold-coast/",
-            "Approx. AUD $180/night",
-            "About 0.6 km, 6-minute walk",
-            "Outdoor pool, gym, on-site dining, high-speed Wi-Fi, accessible rooms, lifts, and hearing loops"
-          ],
-          [
-            "Avani Broadbeach Residences",
-            "https://www.avanihotels.com/en/broadbeach",
-            "Approx. AUD $210/night",
-            "About 0.6 km, 7-minute walk",
-            "Apartment-style living, modern amenities, pool, fitness centre, step-free access, and lift to all floors"
-          ],
-          [
-            "Meriton Suites Broadbeach",
-            "https://www.meritonsuites.com.au/our-hotels/qld/gold-coast/broadbeach/",
-            "Approx. AUD $255/night",
-            "About 0.7 km, 6-minute walk",
-            "Spacious suites with full kitchens, indoor/outdoor pool, gym, lift access, and wheelchair-friendly suites"
-          ],
-          [
-            "Sofitel Gold Coast Broadbeach",
-            "https://www.sofitelgoldcoast.com.au/",
-            "Approx. AUD $350/night",
-            "About 0.4 km, 4-minute walk",
-            "Luxury beachfront property, two pools, fine dining, concierge, accessible rooms, ramps, lifts, and visual alarms"
-          ],
-          [
-            "The Star Grand at The Star Gold Coast",
-            "https://www.star.com.au/goldcoast",
-            "Approx. AUD $220-520/night",
-            "About 0.4 km, 5-minute walk",
-            "Casino, multiple restaurants, spa, gym, resort-style pools, and fully accessible rooms and facilities"
-          ]
+          ["The Langham, Gold Coast", "Between Surfers Paradise and Broadbeach", "<a href=\"https://www.langhamhotels.com/en/the-langham/gold-coast/\">Official website</a>"],
+          ["voco Gold Coast", "Surfers Paradise", "<a href=\"https://goldcoast.vocohotels.com/home\">Official website</a>"],
+          ["Hilton Surfers Paradise Hotel & Residences", "Central Surfers Paradise", "<a href=\"https://hiltonsurfersparadise.com.au/\">Official website</a>"],
+          ["QT Gold Coast", "Surfers Paradise", "<a href=\"https://www.qthotels.com/gold-coast/\">Official website</a>"]
         ]
       }
-    },
-    {
-      "heading": "Conference Rates",
-      "paragraphs": [
-        "Negotiated conference rates are not finalized. Several hotels have expressed interest in providing discounted rates, contingent on a minimum number of bookings.",
-        "The organizing team plans to finalize hotel agreements in October 2026, once early attendance becomes clearer following the main paper submission deadline. Confirmed conference rates will be published on the conference website no later than November 2026, giving authors and international participants time to plan travel and accommodation."
-      ]
-    },
-    {
-      "heading": "Transportation Options",
-      "paragraphs": [
-        "The Gold Coast Convention and Exhibition Centre is located next to Broadbeach North Tram station, making it easily accessible by tram. The recommended hotels are all within approximately 0.5 km walking distance of the venue."
-      ]
     }
   ]
 }

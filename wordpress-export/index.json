@@ -140,6 +140,27 @@
     "kind": "basic"
   },
   {
+    "title": "Venue",
+    "slug": "venue-travel/venue",
+    "wordpressPath": "/venue-travel/venue/",
+    "file": "full-pages/venue-travel__venue.html",
+    "kind": "basic"
+  },
+  {
+    "title": "Travel to Gold Coast",
+    "slug": "venue-travel/travel",
+    "wordpressPath": "/venue-travel/travel/",
+    "file": "full-pages/venue-travel__travel.html",
+    "kind": "basic"
+  },
+  {
+    "title": "Accommodation",
+    "slug": "venue-travel/accommodation",
+    "wordpressPath": "/venue-travel/accommodation/",
+    "file": "full-pages/venue-travel__accommodation.html",
+    "kind": "basic"
+  },
+  {
     "title": "Competitions",
     "slug": "program/competitions",
     "wordpressPath": "/program/competitions/",

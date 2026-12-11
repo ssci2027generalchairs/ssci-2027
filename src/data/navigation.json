@@ -96,6 +96,18 @@
       {
         "label": "Registration",
         "href": "/registration/"
+      },
+      {
+        "label": "Venue",
+        "href": "/venue-travel/venue/"
+      },
+      {
+        "label": "Travel to Gold Coast",
+        "href": "/venue-travel/travel/"
+      },
+      {
+        "label": "Accommodation",
+        "href": "/venue-travel/accommodation/"
       }
     ]
   },
@@ -154,7 +166,7 @@
     "hidden": true,
     "items": [
       {
-        "label": "Venue Information",
+        "label": "Venue",
         "href": "/venue-travel/venue/"
       },
       {

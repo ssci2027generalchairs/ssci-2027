@@ -11,6 +11,7 @@ Table 1-1-1. Parent page setup.
 | About | about | - | /about/ | Parent page for About child pages; content can be empty or a simple redirect. |
 | Submissions | submissions | - | /submissions/ | Parent page for submission child pages; content can be empty or a simple redirect. |
 | Program | program | - | /program/ | Parent page for program child pages; content can be empty or a simple redirect. |
+| Venue and Travel | venue-travel | - | /venue-travel/ | Parent page for venue/travel child pages; edit slug manually to venue-travel. |
 | Sponsors | sponsors | - | /sponsors/ | Parent page for sponsor child pages; content can be empty or a simple redirect. |
 
 ## 2. Content Pages
@@ -39,5 +40,8 @@ Table 2-1-1. Content page setup.
 | 2027 IEEE Symposium on Trustworthy, Explainable and Responsible CI (IEEE CITREx) | trustworthy-explainable-responsible-ci | Symposia | /symposia/trustworthy-explainable-responsible-ci/ | full-pages/symposia__trustworthy-explainable-responsible-ci.html |  |
 | 2027 IEEE Symposium for Multidisciplinary Computational Intelligence Incubators (IEEE MCII) | multidisciplinary-incubators | Symposia | /symposia/multidisciplinary-incubators/ | full-pages/symposia__multidisciplinary-incubators.html |  |
 | Registration | registration | - | /registration/ | full-pages/registration.html |  |
+| Venue | venue | Venue and Travel | /venue-travel/venue/ | full-pages/venue-travel__venue.html |  |
+| Travel to Gold Coast | travel | Venue and Travel | /venue-travel/travel/ | full-pages/venue-travel__travel.html |  |
+| Accommodation | accommodation | Venue and Travel | /venue-travel/accommodation/ | full-pages/venue-travel__accommodation.html |  |
 | Competitions | competitions | Program | /program/competitions/ | full-pages/program__competitions.html |  |
 | Call for Sponsors | call-for-sponsors | Sponsors | /sponsors/call-for-sponsors/ | full-pages/sponsors__call-for-sponsors.html |  |
