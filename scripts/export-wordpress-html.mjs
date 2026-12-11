@@ -92,7 +92,7 @@ const renderTable = (table) => {
 const renderBullet = (item) => {
   if (typeof item === 'string') return renderInlineContent(item);
   if (item?.href && item?.label) {
-    return `<a href="${escapeHtml(pageUrl(item.href))}">${escapeHtml(item.label)}</a>`;
+    return `<a${item.nowrap ? ' class="ssci-nowrap-link"' : ''} href="${escapeHtml(pageUrl(item.href))}">${escapeHtml(item.label)}</a>`;
   }
   return escapeHtml(item?.label || '');
 };
@@ -131,7 +131,7 @@ const renderSections = (sections = []) => sections
     section.heading ? `<h2>${escapeHtml(section.heading)}</h2>` : '',
     ...(section.paragraphs || []).map(paragraph),
     section.bullets?.length
-      ? `<ul>${section.bullets.map((item) => `<li>${renderBullet(item)}</li>`).join('')}</ul>`
+      ? `<ul>${section.bullets.map((item) => `<li${typeof item !== 'string' && item.nowrap ? ' class="ssci-nowrap-link-item"' : ''}>${renderBullet(item)}</li>`).join('')}</ul>`
       : '',
     section.cards?.length ? renderCards(section.cards) : '',
     section.table ? renderTable(section.table) : '',
@@ -849,7 +849,7 @@ body:has(.ssci-wp-shell) .entry-content.padding {
   pointer-events: auto;
 }
 
-.ssci-wp-primary-nav > ul > .ssci-wp-nav-item:nth-last-child(-n+2) .ssci-wp-dropdown {
+.ssci-wp-primary-nav > ul > .ssci-wp-nav-item:nth-last-child(-n+3) .ssci-wp-dropdown {
   right: 0;
   left: auto;
 }
@@ -866,6 +866,21 @@ body:has(.ssci-wp-shell) .entry-content.padding {
 
 .ssci-wp-dropdown a:hover {
   color: var(--ssci-orange) !important;
+}
+
+@media (min-width: 981px) {
+  .ssci-wp-has-menu .ssci-wp-dropdown {
+    grid-template-columns: repeat(2, minmax(190px, 1fr));
+    width: 440px;
+  }
+}
+
+.ssci-nowrap-link-item {
+  grid-column: 1 / -1;
+}
+
+.ssci-nowrap-link {
+  white-space: nowrap;
 }
 
 .ssci-wp-nav-toggle,

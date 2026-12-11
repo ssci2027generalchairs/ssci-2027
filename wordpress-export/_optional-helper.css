@@ -257,7 +257,7 @@ body:has(.ssci-wp-shell) .entry-content.padding {
   pointer-events: auto;
 }
 
-.ssci-wp-primary-nav > ul > .ssci-wp-nav-item:nth-last-child(-n+2) .ssci-wp-dropdown {
+.ssci-wp-primary-nav > ul > .ssci-wp-nav-item:nth-last-child(-n+3) .ssci-wp-dropdown {
   right: 0;
   left: auto;
 }
@@ -274,6 +274,21 @@ body:has(.ssci-wp-shell) .entry-content.padding {
 
 .ssci-wp-dropdown a:hover {
   color: var(--ssci-orange) !important;
+}
+
+@media (min-width: 981px) {
+  .ssci-wp-has-menu .ssci-wp-dropdown {
+    grid-template-columns: repeat(2, minmax(190px, 1fr));
+    width: 440px;
+  }
+}
+
+.ssci-nowrap-link-item {
+  grid-column: 1 / -1;
+}
+
+.ssci-nowrap-link {
+  white-space: nowrap;
 }
 
 .ssci-wp-nav-toggle,

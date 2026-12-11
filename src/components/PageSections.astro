@@ -7,6 +7,7 @@ interface TableData {
 interface LinkItem {
   label: string;
   href: string;
+  nowrap?: boolean;
 }
 
 interface CardItem {
@@ -53,8 +54,8 @@ const withBase = (href: string) => {
         {section.bullets?.length ? (
           <ul>
             {section.bullets.map((item) => (
-              <li>
-                {typeof item === 'string' ? <Fragment set:html={item} /> : <a href={withBase(item.href)}>{item.label}</a>}
+              <li class:list={[typeof item !== 'string' && item.nowrap && 'nowrap-link-item']}>
+                {typeof item === 'string' ? <Fragment set:html={item} /> : <a class:list={[item.nowrap && 'nowrap-link']} href={withBase(item.href)}>{item.label}</a>}
               </li>
             ))}
           </ul>

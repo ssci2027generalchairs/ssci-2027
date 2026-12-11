@@ -20,7 +20,8 @@
       "bullets": [
         {
           "label": "Crowne Plaza Surfers Paradise official website",
-          "href": "https://crowneplazasurfersparadise.com.au/"
+          "href": "https://crowneplazasurfersparadise.com.au/",
+          "nowrap": true
         }
       ],
       "actions": [

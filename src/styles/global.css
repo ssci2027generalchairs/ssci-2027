@@ -1739,7 +1739,7 @@ tr:last-child td {
   top: 100%;
 }
 
-.primary-nav > ul > .nav-item:nth-last-child(-n+2) .dropdown {
+.primary-nav > ul > .nav-item:nth-last-child(-n+3) .dropdown {
   right: 0;
   left: auto;
 }
@@ -1759,6 +1759,21 @@ tr:last-child td {
 .dropdown a.active {
   color: var(--blue);
   background: var(--soft);
+}
+
+@media (min-width: 981px) {
+  .nav-item.has-menu .dropdown {
+    grid-template-columns: repeat(2, minmax(190px, 1fr));
+    width: 440px;
+  }
+}
+
+.nowrap-link-item {
+  grid-column: 1 / -1;
+}
+
+.nowrap-link {
+  white-space: nowrap;
 }
 .hero {
   min-height: max(500px, calc(100vh - 132px));

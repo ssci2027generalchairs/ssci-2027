@@ -259,7 +259,7 @@ body:has(.ssci-wp-shell) .entry-content.padding {
   pointer-events: auto;
 }
 
-.ssci-wp-primary-nav > ul > .ssci-wp-nav-item:nth-last-child(-n+2) .ssci-wp-dropdown {
+.ssci-wp-primary-nav > ul > .ssci-wp-nav-item:nth-last-child(-n+3) .ssci-wp-dropdown {
   right: 0;
   left: auto;
 }
@@ -276,6 +276,21 @@ body:has(.ssci-wp-shell) .entry-content.padding {
 
 .ssci-wp-dropdown a:hover {
   color: var(--ssci-orange) !important;
+}
+
+@media (min-width: 981px) {
+  .ssci-wp-has-menu .ssci-wp-dropdown {
+    grid-template-columns: repeat(2, minmax(190px, 1fr));
+    width: 440px;
+  }
+}
+
+.ssci-nowrap-link-item {
+  grid-column: 1 / -1;
+}
+
+.ssci-nowrap-link {
+  white-space: nowrap;
 }
 
 .ssci-wp-nav-toggle,
@@ -1293,7 +1308,7 @@ body:has(.ssci-wp-shell) .entry-content.padding {
 <p>The organizing team will continue working with the hotel to extend the booking period where possible, but an extension cannot be guaranteed.</p>
 <p><strong>Address:</strong> 2807 Gold Coast Highway, Surfers Paradise, QLD 4217, Australia.</p>
 <p>For dates outside the conference-rate period or assistance with a booking, contact the conference team at <a href="mailto:ssci2027@intelliaevents.com.au">ssci2027@intelliaevents.com.au</a>.</p>
-<ul><li><a href="https://crowneplazasurfersparadise.com.au/">Crowne Plaza Surfers Paradise official website</a></li></ul>
+<ul><li class="ssci-nowrap-link-item"><a class="ssci-nowrap-link" href="https://crowneplazasurfersparadise.com.au/">Crowne Plaza Surfers Paradise official website</a></li></ul>
 <div class="ssci-action-row">
 <a class="ssci-button" href="https://book.passkey.com/e/51366738">Book the SSCI 2027 conference rate</a>
 <small>Book early — rooms are limited and availability after 29 December 2026 is expected to be very limited.</small>
