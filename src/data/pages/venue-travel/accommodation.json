@@ -3,6 +3,10 @@
   "title": "Accommodation",
   "summary": "Book the SSCI 2027 conference hotel at a special rate, or explore other nearby upscale accommodation.",
   "kind": "basic",
+  "heroImage": {
+    "src": "/assets/images/venue/crowne-plaza-surfers-paradise-ocean-view-room.jpeg",
+    "alt": "Guest room with an ocean view at Crowne Plaza Surfers Paradise"
+  },
   "sections": [
     {
       "heading": "Crowne Plaza Surfers Paradise — Conference Hotel",
@@ -28,7 +32,33 @@
       ]
     },
     {
-      "heading": "Other Nearby 4–5 Star Hotels",
+      "heading": "Rooms at the Conference Hotel",
+      "paragraphs": [
+        "The images below show examples of guest rooms and suites at Crowne Plaza Surfers Paradise. Room types and views are subject to availability."
+      ],
+      "cards": [
+        {
+          "title": "Twin Guest Room",
+          "href": "https://book.passkey.com/e/51366738",
+          "image": "/assets/images/venue/crowne-plaza-surfers-paradise-twin-room.jpeg",
+          "text": "A comfortable guest room with two beds."
+        },
+        {
+          "title": "Suite Living Area",
+          "href": "https://book.passkey.com/e/51366738",
+          "image": "/assets/images/venue/crowne-plaza-surfers-paradise-suite-living-area.jpeg",
+          "text": "A spacious living area in one of the hotel's suites."
+        },
+        {
+          "title": "King Guest Room",
+          "href": "https://book.passkey.com/e/51366738",
+          "image": "/assets/images/venue/crowne-plaza-surfers-paradise-king-room.jpeg",
+          "text": "A guest room with a king bed at the conference hotel."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby Hotels",
       "paragraphs": [
         "The hotels below are additional upscale options in Surfers Paradise and nearby Broadbeach. They are not part of the SSCI 2027 room block, and their rates and availability should be checked directly with each property."
       ],

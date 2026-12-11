@@ -30,10 +30,22 @@
       ],
       "cards": [
         {
-          "title": "Explore the venue's meeting spaces",
+          "title": "Grand Ballroom",
           "href": "https://crowneplazasurfersparadise.com.au/meetings/",
           "image": "/assets/images/venue/crowne-plaza-surfers-paradise-ballroom.jpeg",
-          "text": "Conference room at Crowne Plaza Surfers Paradise"
+          "text": "The hotel's main ballroom set for a conference event."
+        },
+        {
+          "title": "Kauri and Cypress Rooms",
+          "href": "https://crowneplazasurfersparadise.com.au/meetings/",
+          "image": "/assets/images/venue/crowne-plaza-surfers-paradise-kauri-cypress-theatre.jpeg",
+          "text": "Flexible meeting space arranged in theatre style."
+        },
+        {
+          "title": "Monaco Meeting Room",
+          "href": "https://crowneplazasurfersparadise.com.au/meetings/",
+          "image": "/assets/images/venue/crowne-plaza-surfers-paradise-monaco-meeting-room.jpeg",
+          "text": "A bright meeting room for conference sessions and workshops."
         }
       ]
     },
