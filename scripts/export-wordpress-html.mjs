@@ -11,6 +11,7 @@ const assetBase = (assetBaseArg?.split('=').slice(1).join('=') || process.env.WO
   .replace(/\/?$/, '/');
 const wordpressAssetFileNames = new Map([
   ['griffith-logo.png', 'griffith-logo-1.png'],
+  ['crowne-plaza-surfers-paradise-ocean-view-room.jpeg', 'crowne-plaza-surfers-paradise-ocean-view-room-1.jpeg'],
 ]);
 
 const readJson = async (relativePath) => JSON.parse(
