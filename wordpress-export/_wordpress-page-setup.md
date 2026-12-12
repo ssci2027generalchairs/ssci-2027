@@ -40,6 +40,7 @@ Table 2-1-1. Content page setup.
 | 2027 IEEE Symposium on Trustworthy, Explainable and Responsible CI (IEEE CITREx) | trustworthy-explainable-responsible-ci | Symposia | /symposia/trustworthy-explainable-responsible-ci/ | full-pages/symposia__trustworthy-explainable-responsible-ci.html |  |
 | 2027 IEEE Symposium for Multidisciplinary Computational Intelligence Incubators (IEEE MCII) | multidisciplinary-incubators | Symposia | /symposia/multidisciplinary-incubators/ | full-pages/symposia__multidisciplinary-incubators.html |  |
 | Registration | registration | - | /registration/ | full-pages/registration.html |  |
+| IEEE CIS Participation and Travel Grants | travel-grants | Venue and Travel | /venue-travel/travel-grants/ | full-pages/venue-travel__travel-grants.html |  |
 | Venue | venue | Venue and Travel | /venue-travel/venue/ | full-pages/venue-travel__venue.html |  |
 | Travel to Gold Coast | travel | Venue and Travel | /venue-travel/travel/ | full-pages/venue-travel__travel.html |  |
 | Accommodation | accommodation | Venue and Travel | /venue-travel/accommodation/ | full-pages/venue-travel__accommodation.html |  |

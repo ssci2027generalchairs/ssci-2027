@@ -140,6 +140,13 @@
     "kind": "basic"
   },
   {
+    "title": "IEEE CIS Participation and Travel Grants",
+    "slug": "venue-travel/travel-grants",
+    "wordpressPath": "/venue-travel/travel-grants/",
+    "file": "full-pages/venue-travel__travel-grants.html",
+    "kind": "basic"
+  },
+  {
     "title": "Venue",
     "slug": "venue-travel/venue",
     "wordpressPath": "/venue-travel/venue/",

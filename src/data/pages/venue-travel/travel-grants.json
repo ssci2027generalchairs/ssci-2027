@@ -1,12 +1,69 @@
 {
   "slug": "venue-travel/travel-grants",
-  "title": "Travel Grants",
-  "summary": "Student and early-career support information will be added here.",
+  "title": "IEEE CIS Participation and Travel Grants",
+  "summary": "Participation and travel grant opportunities for IEEE CIS members attending IEEE SSCI 2027 in person.",
   "kind": "basic",
   "sections": [
     {
       "paragraphs": [
-        "Sponsorship income is planned to support student travel grants, reduced registration fees, early-career researcher support, prizes, and inclusive hybrid participation where needed."
+        "The IEEE Computational Intelligence Society (CIS) is pleased to offer the following types of participation and travel grants to IEEE CIS members who are interested in attending IEEE SSCI 2027 and presenting their papers in person."
+      ]
+    },
+    {
+      "heading": "IEEE CIS Conference Travel Grant for Students",
+      "paragraphs": [
+        "This program offers a limited number of grants to assist IEEE CIS Student Members to travel to attend IEEE CIS conferences and present their papers."
+      ]
+    },
+    {
+      "heading": "IEEE CIS Conference Travel Grant for Researchers from Developing Countries",
+      "paragraphs": [
+        "This program offers a limited number of travel grants to assist IEEE CIS Members of any grade higher than Student to travel to attend IEEE CIS conferences and present their papers."
+      ]
+    },
+    {
+      "heading": "IEEE CIS Travel Grant for Young Professionals",
+      "paragraphs": [
+        "The IEEE CIS Travel Grant for Young Professionals offers a limited number of grants to assist IEEE CIS members who are young professionals and early-career researchers from both academia and industry in presenting papers at IEEE CIS financially sponsored conferences."
+      ]
+    },
+    {
+      "heading": "IEEE CIS Participation Grant for Students",
+      "paragraphs": [
+        "This program offers a limited number of grants to support non-lead Student Authors and Non-Author Students attending IEEE CIS conferences. This grant waives or provides a discount for the student early registration fee."
+      ]
+    },
+    {
+      "heading": "Grant Reimbursement",
+      "paragraphs": [
+        "The grant will be provided in the form of digital reimbursement of a fixed amount after the recipient has participated in the conference in person as a registered attendee. The approved amount is typically USD 600 for intra-continental participants and USD 1,200 for inter-continental participants, subject to IEEE CIS confirmation."
+      ]
+    },
+    {
+      "heading": "Applications and Important Dates",
+      "paragraphs": [
+        "For full instructions on eligibility, application requirements, and the application submission link, please visit the IEEE CIS Conference Participation and Travel Grants page.",
+        "For any queries regarding the grants, please contact the CIS Travel Grants Subcommittee Chair, Sutasinee Thovuttikul, at <a href=\"mailto:sutasinee.th@cmu.ac.th\">sutasinee.th@cmu.ac.th</a>.",
+        "Paper notifications are scheduled for <strong>10 November 2026</strong>, which is also the travel grant application deadline. Outcomes will be communicated by <strong>25 November 2026</strong>."
+      ],
+      "actions": [
+        {
+          "label": "View Grant Instructions and Apply",
+          "href": "https://cis.ieee.org/activities/membership-activities/travel-grants"
+        }
+      ]
+    },
+    {
+      "heading": "How to Become an IEEE CIS Member",
+      "actions": [
+        {
+          "label": "Become an IEEE Member",
+          "href": "https://www.ieee.org/membership-catalog/productdetail/showProductDetailPage.html?product=MEMIEEE500"
+        },
+        {
+          "label": "Become an IEEE CIS Member",
+          "href": "https://www.ieee.org/membership-catalog/productdetail/showProductDetailPage.html?product=MEMCIS011"
+        }
       ]
     }
   ]

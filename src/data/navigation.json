@@ -98,6 +98,10 @@
         "href": "/registration/"
       },
       {
+        "label": "Travel Grants",
+        "href": "/venue-travel/travel-grants/"
+      },
+      {
         "label": "Venue",
         "href": "/venue-travel/venue/"
       },
